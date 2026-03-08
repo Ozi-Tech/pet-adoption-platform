@@ -1,0 +1,12 @@
+[project]
+name = "pet-adoption-platform"
+version = "0.1.0"
+description = "Full-stack web application for browsing and managing pet adoption listings. Built with React, Python/FastAPI, and MongoDB"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beanie>=1.29.0",
+    "fastapi[standard]>=0.115.11",
+    "motor[srv]>=3.7.0",
+    "strawberry-graphql[debug-server]>=0.262.5",
+]
