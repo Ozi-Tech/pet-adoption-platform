@@ -1,4 +1,4 @@
-CST8276 Group Project  
+Group Project  
   
 Backend Installation Instructions: 
 ---
